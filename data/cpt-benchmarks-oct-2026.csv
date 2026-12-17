@@ -1,0 +1,28 @@
+id,cpt,name,modality,medicare_freestanding_usd,medicare_hospital_facility_usd,medicare_professional_usd,medicare_hospital_total_usd,typical_freestanding_low_usd,typical_freestanding_high_usd,typical_hospital_low_usd,typical_hospital_high_usd
+mri-brain,70551,"Brain MRI without contrast",mri,195.4,243.77,67.8,311.57,400,900,1500,3500
+mri-brain-contrast,70553,"Brain MRI without and with contrast",mri,316.97,356.43,105.21,461.64,600,1300,2000,4500
+mri-cervical,72141,"Cervical spine (neck) MRI without contrast",mri,190.72,243.77,68.14,311.91,400,900,1400,3200
+mri-lumbar,72148,"Lumbar spine MRI without contrast",mri,191.72,243.77,68.47,312.24,400,900,1400,3200
+mri-lumbar-contrast,72158,"Lumbar spine MRI without and with contrast",mri,318.31,356.43,105.55,461.98,600,1300,2000,4500
+mri-shoulder,73221,"Shoulder or arm joint MRI without contrast",mri,205.08,243.77,63.13,306.90,400,850,1300,3000
+mri-knee,73721,"Knee or other leg joint MRI without contrast",mri,204.41,243.77,62.79,306.56,400,850,1300,3000
+mri-breast,77049,"Breast MRI, bilateral, without and with contrast",mri,339.69,356.43,105.88,462.31,650,1400,2200,4800
+ct-head,70450,"Head CT without contrast",ct,106.55,106.81,39.41,146.22,200,450,800,2000
+ct-chest,71250,"Chest CT without contrast",ct,132.6,106.81,49.43,156.24,250,550,900,2200
+ct-lung-screening,71271,"Low-dose lung cancer screening CT",ct,136.28,106.81,49.43,156.24,150,350,500,1200
+ct-calcium-score,75571,"Coronary calcium score CT (heart)",ct,99.53,88.91,26.72,115.63,75,200,250,700
+ct-abdomen-pelvis,74177,"Abdomen and pelvis CT with contrast",ct,300.27,356.43,83.84,440.27,350,800,1500,3500
+us-abdomen,76700,"Abdominal ultrasound, complete",ultrasound,114.23,106.81,37.41,144.22,150,350,500,1200
+us-pelvis,76856,"Pelvic ultrasound, complete",ultrasound,105.21,106.81,32.4,139.21,150,350,450,1100
+us-breast,76641,"Breast ultrasound, complete (one side)",ultrasound,100.2,106.81,33.73,140.54,150,350,450,1100
+us-pregnancy,76805,"Obstetric (pregnancy) ultrasound, 14+ weeks",ultrasound,135.94,106.81,47.1,153.91,180,400,500,1300
+us-thyroid,76536,"Thyroid or neck ultrasound",ultrasound,108.55,106.81,26.39,133.20,120,300,400,1000
+us-dvt-leg,93971,"Leg venous duplex (DVT) ultrasound, one leg",ultrasound,116.24,106.81,20.37,127.18,180,400,550,1400
+us-carotid,93880,"Carotid artery duplex ultrasound",ultrasound,189.05,243.77,37.41,281.18,200,450,600,1400
+xr-chest,71046,"Chest X-ray, 2 views",xray,33.07,88.91,10.02,98.93,40,110,150,450
+xr-knee,73560,"Knee X-ray, 1–2 views",xray,34.4,88.91,8.02,96.93,50,120,180,450
+xr-lumbar,72100,"Lumbar spine X-ray, 2–3 views",xray,40.42,106.81,10.69,117.50,60,150,200,500
+mammo-screening,77067 + 77063,"Screening 3D mammogram (tomosynthesis)",mammography,177.36,114.56,62.79,177.35,150,300,300,650
+mammo-diagnostic,77066 + G0279,"Diagnostic 3D mammogram, both breasts",mammography,197.4,123.25,74.15,197.40,200,450,450,1000
+dexa,77080,"DEXA bone density scan (hip and spine)",dexa,39.41,106.81,9.35,116.16,75,175,250,600
+pet-ct,78815,"PET/CT, skull base to mid-thigh",pet-ct,,1460.92,109.55,1570.47,1500,3000,4500,9000
